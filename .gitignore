@@ -1,0 +1,8 @@
+password/
+*.log
+*.tmp
+*.bak
+.DS_Store
+node_modules/
+dist/
+build/
